@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Mazda CX-50 2023 2.0L Comfort Edition",
+    "price_yuan": 182300,
+    "engine_l": 2.0,
+    "year": 2023,
+    "image": "https://wyautoexport.com/static/upload/image/20260408/1775640173195492.jpg",
+    "final_price_rub": 1410150
+  },
+  {
+    "name": "Volkswagen Lamando 2022 Lamando L 280TSI DSG Super Hot Flagship Edition",
+    "price_yuan": 161300,
+    "engine_l": 1.4,
+    "year": 2022,
+    "image": "https://wyautoexport.com/static/upload/image/20260408/1775638585925609.jpg",
+    "final_price_rub": 1273650
+  },
+  {
+    "name": "Volkswagen Lavida 2023 280TSI DSG Eternal Edition",
+    "price_yuan": 107300,
+    "engine_l": 1.4,
+    "year": 2022,
+    "image": "https://wyautoexport.com/static/upload/image/20260408/1775636471265052.jpg",
+    "final_price_rub": 922650
+  },
+  {
+    "name": "Geely Vision X6 2021 PRO 1.4T Automatic Premium Edition",
+    "price_yuan": 93300,
+    "engine_l": 1.4,
+    "year": 2022,
+    "image": "https://wyautoexport.com/static/upload/image/20260407/1775541028357932.jpg",
+    "final_price_rub": 831650
+  },
+  {
+    "name": "Mercedes-Benz A-Class 2022 Facelift A 180 L Sport Sedan",
+    "price_yuan": 154300,
+    "engine_l": 1.3,
+    "year": 2022,
+    "image": "https://wyautoexport.com/static/upload/image/20260407/1775540409271576.jpg",
+    "final_price_rub": 1228150
+  },
+  {
+    "name": "Jetta VS5 2021 280TSI Automatic Enjoyment Edition",
+    "price_yuan": 83300,
+    "engine_l": 1.4,
+    "year": 2021,
+    "image": "https://wyautoexport.com/static/upload/image/20260403/1775206250417203.jpg",
+    "final_price_rub": 766650
+  },
+  {
+    "name": "Toyota Yaris 2021 Yaris X 1.5L CVT Luxury Edition",
+    "price_yuan": 67300,
+    "engine_l": 1.5,
+    "year": 2021,
+    "image": "https://wyautoexport.com/static/upload/image/20260403/1775203145532522.jpg",
+    "final_price_rub": 662650
+  },
+  {
+    "name": "Chevrolet Cruze 2023 1.5L Dual-Clutch Enjoy Edition",
+    "price_yuan": 67300,
+    "engine_l": 1.5,
+    "year": 2022,
+    "image": "https://wyautoexport.com/static/upload/image/20260402/1775094065728842.jpg",
+    "final_price_rub": 662650
+  },
+  {
+    "name": "Skoda Kamiq 2022 1.5L Automatic Comfort Edition",
+    "price_yuan": 90300,
+    "engine_l": 1.5,
+    "year": 2022,
+    "image": "https://wyautoexport.com/static/upload/image/20260401/1775034731818374.jpg",
+    "final_price_rub": 812150
+  },
+  {
+    "name": "Skoda Karoq 2025 TSI280 Luxury Edition",
+    "price_yuan": 144300,
+    "engine_l": 1.4,
+    "year": 2025,
+    "image": "https://wyautoexport.com/static/upload/image/20260401/1775033342956771.jpg",
+    "final_price_rub": 1161350
+  }
+]
